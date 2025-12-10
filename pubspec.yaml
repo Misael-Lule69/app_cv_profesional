@@ -1,0 +1,55 @@
+name: app_cv_prof
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # HTTP requests
+  http: ^1.2.2
+  
+  # Google Maps
+  google_maps_flutter: ^2.6.1
+  
+  # Location services
+  geolocator: ^13.0.1
+  
+  # Date formatting
+  intl: ^0.19.0
+  
+  # Hive Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # PDF Generation
+  pdf: ^3.10.4
+  printing: ^5.11.2
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  permission_handler: ^11.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  
+  # Hive code generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
